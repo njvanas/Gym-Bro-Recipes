@@ -631,6 +631,10 @@ em {
     transform: scale(1.02);
 }
 
+.button-container {
+    margin: 24px 0;
+}
+
 /* Modal */
 .training-modal {
     display: none;
@@ -928,4 +932,78 @@ em {
 
 .content-body a:hover {
     text-decoration: underline;
+}
+
+/* Tools Page Specific Styles */
+.tool-list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin: 32px 0;
+}
+
+.tool-item {
+    background: var(--bg-tertiary);
+    padding: 32px;
+    border-radius: var(--radius-lg);
+    border: 0.5px solid var(--border-light);
+    transition: all var(--transition);
+}
+
+.tool-item:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.tool-item h4 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: var(--text-primary);
+}
+
+.tool-category {
+    display: inline-block;
+    padding: 6px 12px;
+    background: rgba(0, 122, 255, 0.08);
+    border-radius: 16px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--primary-blue);
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.tool-description,
+.tool-necessity,
+.tool-advice,
+.tool-purchase {
+    margin: 12px 0;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--text-primary);
+}
+
+.tool-description strong,
+.tool-necessity strong,
+.tool-advice strong,
+.tool-purchase strong {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 15px;
+    color: var(--text-primary);
+}
+
+.essential {
+    color: #34c759;
+    font-weight: 600;
+}
+
+.advised {
+    color: var(--primary-blue);
+    font-weight: 600;
+}
+
+.want {
+    color: var(--text-secondary);
+    font-weight: 600;
 }
